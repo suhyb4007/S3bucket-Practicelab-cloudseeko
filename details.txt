@@ -1,0 +1,30 @@
+*Steps Performed*
+
+Created S3 Bucket
+
+Bucket Name: practicelab-cloudseeko
+
+Region: N. Virginia (us-east-1)
+
+Storage Class: S3 Standard (Free Tier eligible)
+
+Versioning: Disabled
+
+Block Public Access: All unchecked (so public access can be configured)
+
+Created Folder: items
+
+Uploaded Objects:
+
+PDF: PST-Profile.pdf
+
+Word file: delivery of items.docx
+
+Configured Public Access
+
+Verification:
+
+Opened the object URL in a browser & SS attached:
+
+https://practicelab-cloudseeko.s3.us-east-1.amazonaws.com/items/PST-Profile.pdf
+
